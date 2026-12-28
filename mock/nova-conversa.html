@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assistente | SmartStock</title>
+  <link rel="icon" href="../view/imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../view/css/base.css">
+  <link rel="stylesheet" href="../view/css/icones.css">
+  <link rel="stylesheet" href="../view/css/componentes.css">
+  <link rel="stylesheet" href="../view/css/chat.css">
+  <link rel="stylesheet" href="../view/css/animacoes.css">
+</head>
+<body>
+  <main class="tela tela-chat" id="tela-chat">
+    <header class="chat-topo">
+      <a class="botao-icone" id="botao-voltar" href="inicio.html" aria-label="Voltar"><span class="icone icone-voltar" aria-hidden="true"></span></a>
+      <div class="chat-titulo">
+        <img src="../view/imagens/logo.svg" alt="" width="32" height="32">
+        <h1>Assistente SmartStock</h1>
+      </div>
+      <a class="chat-nova" id="botao-nova-conversa" href="nova-conversa.html" aria-label="Nova conversa"><span class="icone icone-mais" aria-hidden="true"></span> Nova</a>
+    </header>
+
+    <ol class="chat-mensagens" id="lista-mensagens" aria-live="polite">
+    </ol>
+    <div class="vazio" id="chat-vazio">
+      <strong>Peça em uma frase</strong>
+      <p>“Armazene 10 monitores Dell”</p>
+      <p>“Dê baixa em 5 mouses”</p>
+      <p>“Quais itens estão em baixa?”</p>
+    </div>
+    <template id="modelo-mensagem-usuario">
+      <li class="mensagem mensagem-usuario" id="mensagem-usuario-n">
+        <p id="mensagem-usuario-texto-n"></p>
+      </li>
+</template>
+    <template id="modelo-mensagem-ia">
+      <li class="mensagem mensagem-ia" id="mensagem-ia-n">
+        <img src="../view/imagens/logo.svg" alt="Assistente" width="32" height="32">
+        <p id="mensagem-ia-texto-n"></p>
+      </li>
+</template>
+    <template id="modelo-recibo">
+      <li class="recibo" id="recibo-n">
+        <h2><span class="icone icone-certo" aria-hidden="true"></span> <span id="recibo-titulo-n"></span></h2>
+        <p><span class="recibo-rotulo">Item</span> <span id="recibo-produto-n"></span></p>
+        <p><span class="recibo-rotulo">SKU</span> <span id="recibo-sku-n"></span></p>
+        <p><span class="recibo-rotulo">Quantidade</span> <span><span id="recibo-quantidade-n"></span> unidades</span></p>
+      </li>
+</template>
+
+    <form class="chat-barra" id="form-chat" action="chat.html">
+      <div class="chat-entrada">
+        <input id="chat-mensagem" type="text" placeholder="Ex: Dê baixa em 5 mouses..." aria-label="Mensagem para o assistente" autocomplete="off">
+        <button class="botao-icone" id="botao-microfone" type="button" aria-label="Falar a mensagem"><span class="icone icone-microfone" aria-hidden="true"></span></button>
+      </div>
+      <button class="chat-enviar" id="botao-enviar" type="submit" aria-label="Enviar"><span class="icone icone-enviar" aria-hidden="true"></span></button>
+    </form>
+  </main>
+</body>
+</html>
