@@ -10,7 +10,6 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1D6B50?style=for-the-badge&logo=css&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Camada View](https://img.shields.io/badge/MVC-View-E0A526?style=for-the-badge)
 
 Trabalho da disciplina **Tópicos Avançados em Programação** · Turma 2026.2
 
