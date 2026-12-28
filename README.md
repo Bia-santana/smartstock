@@ -8,6 +8,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-2F80ED?style=for-the-badge&logo=css&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
 Trabalho da disciplina **Tópicos Avançados em Programação** · Turma 2026.2
 
 [Protótipo no Figma](https://www.figma.com/design/8nLnrl8QUstH39okb4HCh3/Projeto-T%C3%B3picos-Avan%C3%A7ados?node-id=33-38)
