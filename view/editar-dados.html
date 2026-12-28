@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editar dados pessoais | SmartStock</title>
+  <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/icones.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/conta.css">
+  <link rel="stylesheet" href="css/animacoes.css">
+</head>
+<body>
+  <main class="tela tela-com-menu tela-conta" id="tela-editar-dados">
+    <header class="titulo-voltar">
+      <a class="botao-icone" id="botao-voltar" href="ajustes.html" aria-label="Voltar"><span class="icone icone-voltar" aria-hidden="true"></span></a>
+      <h1>Editar dados pessoais</h1>
+    </header>
+
+    <form class="cartao conta-form" id="form-editar-dados" action="ajustes.html">
+      <img class="conta-foto" id="usuario-foto" src="imagens/avatar.svg" alt="Foto do perfil" width="88" height="88">
+      <div class="campo">
+        <label for="editar-nome">Nome completo</label>
+        <div class="campo-caixa">
+          <span class="icone icone-pessoa" aria-hidden="true"></span>
+          <input id="editar-nome" type="text" placeholder="Digite seu nome" autocomplete=&#34;name&#34;>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="editar-email">E-mail</label>
+        <div class="campo-caixa">
+          <span class="icone icone-email" aria-hidden="true"></span>
+          <input id="editar-email" type="email" placeholder="Digite seu e-mail" autocomplete=&#34;email&#34;>
+        </div>
+      </div>
+<p class="mensagem-erro" id="editar-dados-erro" role="alert"></p>
+      <button class="botao" id="botao-salvar-dados" type="submit">Salvar</button>
+    </form>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-assistente" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html" aria-current="page">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+</body>
+</html>

@@ -1,0 +1,5 @@
+/* Editar dados, alterar senha e detalhes do funcionário. */
+.tela-conta { display: grid; align-content: start; gap: 24px; }
+.conta-form { display: grid; gap: 16px; padding: 24px 20px; }
+.conta-form .botao { margin-top: 4px; }
+.conta-foto { justify-self: center; width: 88px; height: 88px; border-radius: 50%; object-fit: cover; object-position: top; }

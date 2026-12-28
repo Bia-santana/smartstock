@@ -24,11 +24,11 @@
   @keyframes acenar { 0%, 60%, 100% { transform: none; } 75% { transform: scale(1.12) rotate(-8deg); } }
 
   /* Conteúdo entra em sequência, de cima para baixo */
-  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes) > *,
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, .tela-conta) > *,
   #tela-estoque > *, .resumo, .alertas, .atalho-ia { animation: subir 0.45s var(--suave) backwards; }
-  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, #tela-estoque) > :nth-child(2) { animation-delay: 0.05s; }
-  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, #tela-estoque) > :nth-child(3) { animation-delay: 0.1s; }
-  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, #tela-estoque) > :nth-child(n + 4) { animation-delay: 0.15s; }
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, .tela-conta, #tela-estoque) > :nth-child(2) { animation-delay: 0.05s; }
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, .tela-conta, #tela-estoque) > :nth-child(3) { animation-delay: 0.1s; }
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, .tela-conta, #tela-estoque) > :nth-child(n + 4) { animation-delay: 0.15s; }
   .alertas { animation-delay: 0.1s; }
   .atalho-ia { animation-delay: 0.18s; }
 

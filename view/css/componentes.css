@@ -112,6 +112,9 @@ textarea { display: block; padding: 14px; line-height: 1.6; resize: none; }
 /* Título com botão ao lado */
 .titulo-com-acao { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 
+/* Título com a seta de voltar */
+.titulo-voltar { display: flex; align-items: center; gap: 4px; margin-left: -12px; }
+
 /* Cartões e listas */
 .cartao { border: 1px solid var(--linha); border-radius: var(--raio); background: var(--branco); box-shadow: var(--sombra); }
 .lista { display: grid; gap: 12px; }

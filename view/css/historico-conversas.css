@@ -1,0 +1,4 @@
+.tela-conta { display: grid; align-content: start; gap: 20px; }
+.conversa { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 14px 16px; color: var(--texto-suave); font-size: 12px; }
+.conversa strong { grid-column: 1 / -1; color: var(--titulo); font-size: 14px; font-weight: 600; }
+.conversa:hover { background: var(--fundo); }

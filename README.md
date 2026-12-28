@@ -39,6 +39,11 @@ Este repositório tem a **camada de apresentação (View)** do sistema, feita s�
 | Relatórios | `relatorios.html` | Pedido de análise, resposta da IA e tabela de dados |
 | Histórico | `historico.html` | Entradas e saídas por período |
 | Ajustes | `ajustes.html` | Conta, equipe e administração |
+| Recuperar senha | `recuperar-senha.html` | Pedido do link para criar outra senha |
+| Editar dados | `editar-dados.html` | Nome e e-mail da pessoa |
+| Alterar senha | `alterar-senha.html` | Senha atual e senha nova |
+| Funcionário | `detalhes-funcionario.html` | Dados, perfil e remoção da equipe |
+| Histórico de conversas | `historico-conversas.html` | Conversas da equipe com o assistente |
 
 ## 🚀 Como ver
 
@@ -92,7 +97,7 @@ Os ids são o contrato entre a View e o Controller. O visual pode mudar, **os id
 
 **Do mock para os dados reais.** Basta o Controller preencher, nas telas de `view/`, os mesmos ids que o `mock/` já mostra preenchidos.
 
-**Telas sem dados.** Enquanto um id está vazio, o CSS mostra uma barra clara no lugar dele. Listas vazias mostram uma explicação (`produtos-vazio`, `movimentacoes-vazio`, `chat-vazio`), que some quando entra o primeiro item.
+**Telas sem dados.** Enquanto um id está vazio, o CSS mostra uma barra clara no lugar dele. Listas vazias mostram uma explicação (`produtos-vazio`, `movimentacoes-vazio`, `chat-vazio`, `conversas-vazio`), que some quando entra o primeiro item.
 
 **Cores.** A paleta inteira (verde-garrafa, creme e mostarda) fica no começo de `view/css/base.css`. Mudou ali, mudou em todas as telas.
 

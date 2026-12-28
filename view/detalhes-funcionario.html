@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funcionário | SmartStock</title>
+  <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/icones.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/conta.css">
+  <link rel="stylesheet" href="css/animacoes.css">
+</head>
+<body>
+  <main class="tela tela-com-menu tela-conta" id="tela-detalhes-funcionario">
+    <header class="titulo-voltar">
+      <a class="botao-icone" id="botao-voltar" href="ajustes.html" aria-label="Voltar"><span class="icone icone-voltar" aria-hidden="true"></span></a>
+      <h1>Funcionário</h1>
+    </header>
+
+    <form class="cartao conta-form" id="form-funcionario" action="ajustes.html">
+      <img class="conta-foto" id="funcionario-foto" src="imagens/avatar.svg" alt="" width="88" height="88">
+      <div class="campo">
+        <label for="funcionario-nome">Nome completo</label>
+        <div class="campo-caixa">
+          <span class="icone icone-pessoa" aria-hidden="true"></span>
+          <input id="funcionario-nome" type="text" placeholder="Digite o nome do funcionário">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="funcionario-email">E-mail</label>
+        <div class="campo-caixa">
+          <span class="icone icone-email" aria-hidden="true"></span>
+          <input id="funcionario-email" type="email" placeholder="Digite o e-mail">
+        </div>
+      </div>
+<div class="campo">
+        <label for="funcionario-perfil">Perfil</label>
+        <select id="funcionario-perfil">
+          <option>Operador</option>
+          <option>Dono</option>
+        </select>
+      </div>
+      <button class="botao" id="botao-salvar-funcionario" type="submit">Salvar</button>
+    </form>
+
+    <a class="botao-vermelho" id="botao-remover-funcionario" href="#modal-remover-funcionario">Remover da equipe</a>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-assistente" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html" aria-current="page">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+
+  <section class="modal" id="modal-remover-funcionario" role="dialog" aria-labelledby="modal-remover-funcionario-titulo">
+    <form class="modal-caixa" id="form-remover-funcionario" action="ajustes.html">
+      <header class="modal-topo">
+        <h2 id="modal-remover-funcionario-titulo">Remover da equipe?</h2>
+        <a class="modal-fechar" id="modal-remover-funcionario-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+<p>Esta pessoa perde o acesso ao estoque da loja.</p>
+      <button class="botao botao-pequeno" id="modal-remover-funcionario-confirmar" type="submit">Remover</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-remover-funcionario-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+</body>
+</html>
