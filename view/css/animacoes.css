@@ -95,6 +95,9 @@
   .modal:target { animation: aparecer 0.2s; }
   .modal:target .modal-caixa { animation: subir 0.35s var(--suave); }
 
+  .ouvindo { animation: ouvir 1.4s ease-out infinite; }
+  @keyframes ouvir { from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ia) 55%, transparent); } to { box-shadow: 0 0 0 18px transparent; } }
+
   /* Barra que guarda o lugar do dado enquanto ele não chega */
   :is(#usuario-nome, #usuario-email, #loja-nome, #produto-nome, #produto-sku, #produto-quantidade, .resumo-item strong):empty::before { animation: esperar 1.2s ease-in-out infinite alternate; }
   @keyframes esperar { to { opacity: 0.06; } }

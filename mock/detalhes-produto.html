@@ -13,13 +13,16 @@
 </head>
 <body>
   <main class="tela tela-com-menu" id="tela-detalhes-produto">
-    <header>
-      <h1 id="produto-nome">Monitor Dell P2419H</h1>
-      <p class="detalhes-sku">SKU: <span id="produto-sku">MON-D-24</span></p>
+    <header class="titulo-voltar">
+      <a class="botao-icone botao-voltar" id="botao-voltar" href="estoque.html" aria-label="Voltar"><span class="icone icone-voltar" aria-hidden="true"></span></a>
+      <div>
+        <h1 id="produto-nome">Monitor Dell P2419H</h1>
+        <p class="detalhes-sku">SKU: <span id="produto-sku">MON-D-24</span></p>
+      </div>
     </header>
 
     <section>
-      <h2><label for="produto-descricao">Descrição</label> <button class="botao-icone" id="botao-editar-descricao" type="button" aria-label="Editar descrição"><span class="icone icone-editar" aria-hidden="true"></span></button></h2>
+      <h2><label for="produto-descricao">Descrição</label> <a class="botao-icone" id="botao-editar-descricao" href="#modal-editar-descricao" aria-label="Editar descrição"><span class="icone icone-editar" aria-hidden="true"></span></a></h2>
       <textarea id="produto-descricao" rows="5" readonly>Monitor profissional de 23,8 polegadas (comumente chamado de 24&#34;) com painel IPS e resolução Full HD (1920 x 1080) a 60 Hz.</textarea>
     </section>
 
@@ -97,6 +100,21 @@
       <span>Ajustes</span>
     </a>
   </nav>
+
+  <section class="modal" id="modal-editar-descricao" role="dialog" aria-labelledby="modal-editar-descricao-titulo">
+    <form class="modal-caixa" id="form-editar-descricao" action="detalhes-produto.html">
+      <header class="modal-topo">
+        <h2 id="modal-editar-descricao-titulo">Editar descrição</h2>
+        <a class="modal-fechar" id="modal-editar-descricao-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+<div class="campo">
+        <label for="editar-descricao-texto">Descrição</label>
+        <textarea id="editar-descricao-texto" rows="6">Monitor profissional de 23,8 polegadas (comumente chamado de 24&#34;) com painel IPS e resolução Full HD (1920 x 1080) a 60 Hz.</textarea>
+      </div>
+      <button class="botao botao-pequeno" id="modal-editar-descricao-confirmar" type="submit">Salvar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-editar-descricao-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
 
   <section class="modal" id="modal-adicionar-quantidade" role="dialog" aria-labelledby="modal-adicionar-quantidade-titulo">
     <form class="modal-caixa" id="form-adicionar-quantidade" action="detalhes-produto.html">

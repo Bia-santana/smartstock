@@ -109,11 +109,10 @@ textarea { display: block; padding: 14px; line-height: 1.6; resize: none; }
 .mensagem-erro { color: var(--alerta); font-size: 13px; }
 .mensagem-erro:empty { display: none; }
 
-/* Título com botão ao lado */
-.titulo-com-acao { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-
 /* Título com a seta de voltar */
 .titulo-voltar { display: flex; align-items: center; gap: 4px; margin-left: -12px; }
+.titulo-voltar .icone-voltar { --tamanho: 22px; color: var(--titulo); }
+.titulo-voltar > :last-child:not(h1, div) { flex: none; margin-left: auto; }
 
 /* Cartões e listas */
 .cartao { border: 1px solid var(--linha); border-radius: var(--raio); background: var(--branco); box-shadow: var(--sombra); }
@@ -143,8 +142,6 @@ textarea { display: block; padding: 14px; line-height: 1.6; resize: none; }
 
 /* Filtros em cápsula */
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chips-linha { flex-wrap: nowrap; margin: 0 calc(-1 * var(--margem)); padding: 4px var(--margem); overflow-x: auto; scrollbar-width: none; }
-.chips-linha .chip { flex: none; }
 .chip {
   position: relative;
   display: inline-flex;
@@ -233,6 +230,11 @@ textarea { display: block; padding: 14px; line-height: 1.6; resize: none; }
 .modal-fechar { display: grid; place-items: center; width: 40px; height: 40px; margin-right: -10px; border-radius: 10px; color: var(--texto-suave); }
 .modal-fechar:hover { background: var(--fundo); }
 .modal-caixa .campo:last-of-type { margin-bottom: 6px; }
+
+.modal-texto { color: var(--texto-suave); }
+.ouvindo { display: grid; place-items: center; justify-self: center; width: 76px; height: 76px; margin: 8px; border-radius: 50%; background: var(--ia); color: var(--ia-texto); }
+.ouvindo .icone { --tamanho: 30px; }
+.ouvindo + .modal-texto { min-height: 24px; text-align: center; }
 
 /* Celulares estreitos */
 @media (max-width: 379px) {

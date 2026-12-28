@@ -13,15 +13,16 @@
 </head>
 <body>
   <main class="tela tela-com-menu" id="tela-relatorios">
-    <header class="titulo-com-acao">
+    <header class="titulo-voltar">
+      <a class="botao-icone botao-voltar" id="botao-voltar" href="inicio.html" aria-label="Voltar"><span class="icone icone-voltar" aria-hidden="true"></span></a>
       <h1>Relatórios Inteligentes</h1>
-      <button class="botao-exportar" id="botao-exportar-pdf" type="button"><span class="icone icone-exportar" aria-hidden="true"></span> Exportar</button>
+      <a class="botao-exportar" id="botao-exportar-pdf" href="#modal-exportar-relatorio"><span class="icone icone-exportar" aria-hidden="true"></span> Exportar</a>
     </header>
 
     <form class="busca" id="form-relatorio" action="relatorios.html">
       <input id="relatorio-pedido" type="text" placeholder="Ex: Resuma a rotatividade do..." aria-label="Peça uma análise" autocomplete="off">
       <button class="botao-icone" id="botao-pedir-relatorio" type="submit" aria-label="Analisar"><span class="icone icone-lupa" aria-hidden="true"></span></button>
-      <button class="botao-icone" id="botao-microfone" type="button" aria-label="Falar o pedido"><span class="icone icone-microfone" aria-hidden="true"></span></button>
+      <a class="botao-icone" id="botao-microfone" href="#modal-microfone" aria-label="Falar o pedido"><span class="icone icone-microfone" aria-hidden="true"></span></a>
     </form>
 
     <!-- Antes do pedido. O Controller troca o atributo "hidden" entre esta seção e a de baixo. -->
@@ -54,7 +55,7 @@
             </tbody>
           </table>
         </details>
-        <button class="relatorio-exportar" id="botao-exportar-dados" type="button"><span class="icone icone-exportar" aria-hidden="true"></span> Exportar Dados Completos</button>
+        <a class="relatorio-exportar" id="botao-exportar-dados" href="#modal-exportar-dados"><span class="icone icone-exportar" aria-hidden="true"></span> Exportar Dados Completos</a>
       </article>
       <template id="modelo-relatorio-linha">
             <tr id="relatorio-linha-n">
@@ -87,5 +88,56 @@
       <span>Ajustes</span>
     </a>
   </nav>
+
+  <section class="modal" id="modal-exportar-relatorio" role="dialog" aria-labelledby="modal-exportar-relatorio-titulo">
+    <form class="modal-caixa" id="form-exportar-relatorio" action="relatorios.html">
+      <header class="modal-topo">
+        <h2 id="modal-exportar-relatorio-titulo">Exportar relatório</h2>
+        <a class="modal-fechar" id="modal-exportar-relatorio-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+<p class="modal-texto">O arquivo leva o texto da análise e a tabela.</p>
+      <div class="campo">
+        <label for="exportar-relatorio-formato">Formato</label>
+        <select id="exportar-relatorio-formato">
+          <option>PDF</option>
+          <option>Word (.docx)</option>
+        </select>
+      </div>
+      <button class="botao botao-pequeno" id="modal-exportar-relatorio-confirmar" type="submit">Exportar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-exportar-relatorio-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+
+  <section class="modal" id="modal-exportar-dados" role="dialog" aria-labelledby="modal-exportar-dados-titulo">
+    <form class="modal-caixa" id="form-exportar-dados" action="relatorios.html">
+      <header class="modal-topo">
+        <h2 id="modal-exportar-dados-titulo">Exportar dados completos</h2>
+        <a class="modal-fechar" id="modal-exportar-dados-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+<p class="modal-texto">O arquivo leva todos os produtos, não só os da tabela.</p>
+      <div class="campo">
+        <label for="exportar-dados-formato">Formato</label>
+        <select id="exportar-dados-formato">
+          <option>Excel (.xlsx)</option>
+          <option>CSV</option>
+        </select>
+      </div>
+      <button class="botao botao-pequeno" id="modal-exportar-dados-confirmar" type="submit">Exportar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-exportar-dados-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+
+  <section class="modal" id="modal-microfone" role="dialog" aria-labelledby="modal-microfone-titulo">
+    <form class="modal-caixa" id="form-microfone" action="relatorios.html">
+      <header class="modal-topo">
+        <h2 id="modal-microfone-titulo">Pode falar</h2>
+        <a class="modal-fechar" id="modal-microfone-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+<span class="ouvindo" aria-hidden="true"><span class="icone icone-microfone"></span></span>
+      <p class="modal-texto" id="microfone-texto"></p>
+      <button class="botao botao-pequeno" id="modal-microfone-confirmar" type="submit">Enviar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-microfone-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
 </body>
 </html>

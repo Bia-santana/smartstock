@@ -53,10 +53,23 @@
     <form class="chat-barra" id="form-chat" action="chat.html">
       <div class="chat-entrada">
         <input id="chat-mensagem" type="text" placeholder="Ex: Dê baixa em 5 mouses..." aria-label="Mensagem para o assistente" autocomplete="off">
-        <button class="botao-icone" id="botao-microfone" type="button" aria-label="Falar a mensagem"><span class="icone icone-microfone" aria-hidden="true"></span></button>
+        <a class="botao-icone" id="botao-microfone" href="#modal-microfone" aria-label="Falar a mensagem"><span class="icone icone-microfone" aria-hidden="true"></span></a>
       </div>
       <button class="chat-enviar" id="botao-enviar" type="submit" aria-label="Enviar"><span class="icone icone-enviar" aria-hidden="true"></span></button>
     </form>
   </main>
+
+  <section class="modal" id="modal-microfone" role="dialog" aria-labelledby="modal-microfone-titulo">
+    <form class="modal-caixa" id="form-microfone" action="chat.html">
+      <header class="modal-topo">
+        <h2 id="modal-microfone-titulo">Pode falar</h2>
+        <a class="modal-fechar" id="modal-microfone-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+<span class="ouvindo" aria-hidden="true"><span class="icone icone-microfone"></span></span>
+      <p class="modal-texto" id="microfone-texto">Dê baixa em 5 mouses</p>
+      <button class="botao botao-pequeno" id="modal-microfone-confirmar" type="submit">Enviar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-microfone-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
 </body>
 </html>

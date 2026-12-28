@@ -13,7 +13,8 @@
 </head>
 <body>
   <main class="tela tela-com-menu" id="tela-estoque">
-    <header class="titulo-com-acao">
+    <header class="titulo-voltar">
+      <a class="botao-icone botao-voltar" id="botao-voltar" href="inicio.html" aria-label="Voltar"><span class="icone icone-voltar" aria-hidden="true"></span></a>
       <h1>Estoque Atual</h1>
       <a class="botao-acao" id="botao-novo-produto" href="#modal-adicionar-produto"><span class="icone icone-mais" aria-hidden="true"></span> Novo Produto</a>
     </header>
@@ -23,7 +24,7 @@
       <button class="botao-icone" id="botao-buscar-produto" type="submit" aria-label="Buscar"><span class="icone icone-lupa" aria-hidden="true"></span></button>
     </form>
 
-    <fieldset class="chips chips-linha" id="filtros-categoria">
+    <fieldset class="chips" id="filtros-categoria">
       <legend class="so-leitor">Filtrar por categoria</legend>
       <label class="chip" id="filtro-categoria-todos"><input type="radio" name="filtro-categoria" id="filtro-categoria-opcao-todos" checked> <span>Todos</span></label>
       <label class="chip" id="filtro-categoria-1"><input type="radio" name="filtro-categoria" id="filtro-categoria-opcao-1"> <span id="filtro-categoria-nome-1">Eletrônicos</span></label>

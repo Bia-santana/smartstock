@@ -64,7 +64,7 @@ smartstock/
 └── mock/          As mesmas telas, preenchidas com dados de exemplo
 ```
 
-As duas pastas usam o mesmo CSS e os mesmos ids. Os dados da pasta `mock` são inventados. Ela tem um arquivo a mais, `nova-conversa.html`, que mostra o Assistente antes da primeira mensagem.
+As duas pastas usam o mesmo CSS e os mesmos ids. Os dados da pasta `mock` são inventados. Ela tem dois arquivos a mais: `nova-conversa.html`, o Assistente antes da primeira mensagem, e `detalhes-funcionario-ana.html`, o perfil de outra pessoa da equipe.
 
 ## 🧩 Onde a View entra no MVC
 

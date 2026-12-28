@@ -2,5 +2,7 @@
 .tela-entrada { display: flex; flex-direction: column; gap: 24px; padding-top: 0; }
 .entrada-topo { display: grid; justify-items: center; align-content: center; gap: 4px; margin: 0 calc(-1 * var(--margem)); background: var(--topo); color: var(--topo-suave); text-align: center; }
 .entrada-topo :is(h1, .marca) { color: var(--topo-texto); }
+.entrada-topo .botao-voltar { position: absolute; top: 16px; left: 12px; color: inherit; }
+.entrada-topo .botao-voltar:hover { background: var(--topo-botao); }
 .tela-entrada .cartao { display: grid; gap: 16px; padding: 24px 20px; box-shadow: var(--sombra-alta); }
 .entrada-rodape { color: var(--texto-suave); text-align: center; }
