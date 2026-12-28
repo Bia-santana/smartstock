@@ -16,12 +16,12 @@
   .menu-item .icone, .opcao::after, .funcionario::after { transition: transform 0.18s var(--suave); }
   .opcao:hover::after, .funcionario:hover::after { transform: translate(3px, -50%) rotate(45deg); }
 
-  /* Menu: o ícone da tela atual salta e o traço cresce. O brilho da IA pisca de leve. */
+  /* Menu: o ícone da tela atual salta e o traço cresce. O botão do assistente balança de leve. */
   .menu-item[aria-current] .icone { animation: saltar 0.4s var(--suave) backwards; }
   .menu-item[aria-current]::after { animation: crescer 0.35s 0.1s var(--suave) backwards; }
   @keyframes crescer { from { transform: scaleX(0); } }
-  .menu-ia .icone { animation: brilhar 3.2s ease-in-out infinite; }
-  @keyframes brilhar { 0%, 60%, 100% { transform: none; } 75% { transform: scale(1.18) rotate(12deg); } }
+  .menu-ia .icone { animation: acenar 3.2s ease-in-out infinite; }
+  @keyframes acenar { 0%, 60%, 100% { transform: none; } 75% { transform: scale(1.12) rotate(-8deg); } }
 
   /* Conteúdo entra em sequência, de cima para baixo */
   :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes) > *,

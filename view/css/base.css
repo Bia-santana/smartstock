@@ -7,30 +7,47 @@
 @font-face { font-family: Poppins; font-weight: 700; font-display: swap; src: url("../fontes/poppins-bold.woff2") format("woff2"); }
 
 :root {
-  /* Marca. O degradê é só da IA: logo, botão do assistente e envio de mensagem. */
-  --primaria: #0e1b30;
-  --primaria-clara: #1c3155;
-  --secundaria: #1d64d8;
-  --ia: linear-gradient(135deg, #7a2be0, #1668d6);
+  /* Paleta. Para mudar as cores do sistema inteiro, basta trocar estes valores (e as cores do logo). */
+
+  /* Topo das telas */
+  --topo: #12382c;
+  --topo-texto: #fbf7ec;
+  --topo-suave: #c9d6c4;
+  --topo-botao: rgb(251 247 236 / 0.16);
+
+  /* Ações: botões, opção marcada e balão de quem usa */
+  --primaria: #12382c;
+  --primaria-hover: #1d5141;
+  --primaria-texto: #fbf7ec;
+
+  /* Links, foco e tela atual no menu */
+  --secundaria: #1d6b50;
+
+  /* Assistente */
+  --ia: #e0a526;
+  --ia-texto: #1c2a22;
 
   /* Situações: cor forte para texto e ícone, cor clara para o fundo */
-  --sucesso: #0f7a4a;
-  --sucesso-fundo: #e3f6ec;
-  --alerta: #bf2f2f;
-  --alerta-fundo: #fdebeb;
-  --info-fundo: #e6effd;
+  --sucesso: #1f7247;
+  --sucesso-fundo: #e2efdc;
+  --alerta: #a93a22;
+  --alerta-fundo: #f8e3d8;
 
   /* Superfícies e texto */
-  --fundo: #f5f7fb;
-  --branco: #fff;
-  --texto: #1b2436;
-  --texto-suave: #5b6579;
-  --linha: #e1e6ef;
+  --mesa: #e4dcc6;
+  --fundo: #f8f3e6;
+  --branco: #fffdf7;
+  --titulo: #12382c;
+  --texto: #25332c;
+  --texto-suave: #58625a;
+  --linha: #e6dec9;
+  --linha-forte: #c5b997;
 
-  --sombra: 0 1px 2px rgb(14 27 48 / 0.05), 0 6px 16px rgb(14 27 48 / 0.06);
-  --sombra-alta: 0 4px 8px rgb(14 27 48 / 0.06), 0 16px 32px rgb(14 27 48 / 0.12);
-  --raio: 16px;
-  --raio-campo: 12px;
+  --sombra: 0 1px 2px color-mix(in srgb, var(--titulo) 8%, transparent);
+  --sombra-alta: 0 2px 4px color-mix(in srgb, var(--titulo) 6%, transparent), 0 12px 28px color-mix(in srgb, var(--titulo) 12%, transparent);
+  --anel: 0 0 0 3px color-mix(in srgb, var(--secundaria) 22%, transparent);
+  --raio: 14px;
+  --raio-campo: 10px;
   --margem: 24px;
   --menu-altura: 68px;
 }
@@ -39,7 +56,7 @@
 
 body {
   margin: 0;
-  background: #dfe5ef;
+  background: var(--mesa);
   color: var(--texto);
   font: 400 15px/1.5 Poppins, system-ui, sans-serif;
 }
@@ -58,7 +75,7 @@ h1 { color: var(--primaria); font-size: 24px; font-weight: 700; line-height: 1.2
 h1, h2 { text-wrap: balance; }
 p { text-wrap: pretty; }
 
-::selection { background: #cfe0fb; color: var(--primaria); }
+::selection { background: color-mix(in srgb, var(--secundaria) 24%, transparent); }
 input, textarea { caret-color: var(--secundaria); }
 
 :focus-visible { outline: 3px solid var(--secundaria); outline-offset: 2px; }

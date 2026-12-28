@@ -1,6 +1,6 @@
 /* Login e cadastro usam o mesmo desenho: topo escuro com a marca e formulário por cima. */
 .tela-entrada { display: flex; flex-direction: column; gap: 24px; padding-top: 0; }
-.entrada-topo { display: grid; justify-items: center; align-content: center; gap: 4px; margin: 0 calc(-1 * var(--margem)); background: var(--primaria); color: #cdd7ea; text-align: center; }
-.entrada-topo h1 { color: var(--branco); }
+.entrada-topo { display: grid; justify-items: center; align-content: center; gap: 4px; margin: 0 calc(-1 * var(--margem)); background: var(--topo); color: var(--topo-suave); text-align: center; }
+.entrada-topo :is(h1, .marca) { color: var(--topo-texto); }
 .tela-entrada .cartao { display: grid; gap: 16px; padding: 24px 20px; box-shadow: var(--sombra-alta); }
 .entrada-rodape { color: var(--texto-suave); text-align: center; }

@@ -1,9 +1,9 @@
 #tela-detalhes-produto { display: grid; align-content: start; gap: 24px; }
 #tela-detalhes-produto h1 { min-height: 31px; }
-#tela-detalhes-produto h2 { display: flex; align-items: center; min-height: 32px; margin-bottom: 6px; color: var(--primaria); font-size: 16px; font-weight: 600; }
+#tela-detalhes-produto h2 { display: flex; align-items: center; min-height: 32px; margin-bottom: 6px; color: var(--titulo); font-size: 16px; font-weight: 600; }
 .detalhes-sku { margin-top: 4px; color: var(--texto-suave); }
 .detalhes-quantidade { padding: 16px 20px 20px; }
 #tela-detalhes-produto .detalhes-quantidade h2 { margin: 0; color: var(--texto-suave); font-size: 13px; font-weight: 500; }
 .detalhes-quantidade p { display: flex; align-items: baseline; gap: 8px; min-height: 54px; color: var(--texto-suave); }
-.detalhes-quantidade strong { color: var(--primaria); font-size: 36px; font-weight: 700; line-height: 1.5; }
+.detalhes-quantidade strong { color: var(--titulo); font-size: 36px; font-weight: 700; line-height: 1.5; }
 .detalhes-acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }

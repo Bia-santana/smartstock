@@ -6,11 +6,11 @@
 
 **Gestão de estoque por conversa com IA**
 
-![HTML5](https://img.shields.io/badge/HTML5-0E1B30?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-2F80ED?style=for-the-badge&logo=css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-12382C?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1D6B50?style=for-the-badge&logo=css&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Camada View](https://img.shields.io/badge/MVC-View-8A38F5?style=for-the-badge)
+![Camada View](https://img.shields.io/badge/MVC-View-E0A526?style=for-the-badge)
 
 Trabalho da disciplina **Tópicos Avançados em Programação** · Turma 2026.2
 
@@ -93,6 +93,8 @@ Os ids são o contrato entre a View e o Controller. O visual pode mudar, **os id
 **Do mock para os dados reais.** Basta o Controller preencher, nas telas de `view/`, os mesmos ids que o `mock/` já mostra preenchidos.
 
 **Telas sem dados.** Enquanto um id está vazio, o CSS mostra uma barra clara no lugar dele. Listas vazias mostram uma explicação (`produtos-vazio`, `movimentacoes-vazio`, `chat-vazio`), que some quando entra o primeiro item.
+
+**Cores.** A paleta inteira (verde-garrafa, creme e mostarda) fica no começo de `view/css/base.css`. Mudou ali, mudou em todas as telas.
 
 **Classes que mudam com o dado.** Duas situações trocam a cor por classe, sem mexer nos ids:
 
