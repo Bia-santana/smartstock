@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relatórios | SmartStock</title>
+  <link rel="icon" href="../view/imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../view/css/base.css">
+  <link rel="stylesheet" href="../view/css/icones.css">
+  <link rel="stylesheet" href="../view/css/componentes.css">
+  <link rel="stylesheet" href="../view/css/relatorios.css">
+</head>
+<body>
+  <main class="tela tela-com-menu" id="tela-relatorios">
+    <header class="titulo-com-acao">
+      <h1>Relatórios Inteligentes</h1>
+      <button class="botao-exportar" id="botao-exportar-pdf" type="button"><span class="icone icone-exportar" aria-hidden="true"></span> Exportar</button>
+    </header>
+
+    <form class="busca" id="form-relatorio" action="relatorios.html">
+      <input id="relatorio-pedido" type="text" placeholder="Ex: Resuma a rotatividade do..." aria-label="Peça uma análise" autocomplete="off">
+      <button class="botao-icone" id="botao-pedir-relatorio" type="submit" aria-label="Analisar"><span class="icone icone-lupa" aria-hidden="true"></span></button>
+      <button class="botao-icone" id="botao-microfone" type="button" aria-label="Falar o pedido"><span class="icone icone-microfone" aria-hidden="true"></span></button>
+    </form>
+
+    <!-- Antes do pedido. O Controller troca o atributo "hidden" entre esta seção e a de baixo. -->
+    <section id="relatorio-inicial" hidden>
+      <h2 class="rotulo">Relatórios Rápidos</h2>
+      <div class="chips" id="relatorios-rapidos">
+        <button class="chip" id="relatorio-curva-abc" type="button">Curva ABC</button>
+        <button class="chip" id="relatorio-estoque-critico" type="button">Estoque Crítico</button>
+        <button class="chip" id="relatorio-entradas-semana" type="button">Entradas da Semana</button>
+        <button class="chip" id="relatorio-giro-estoque" type="button">Giro de Estoque</button>
+      </div>
+      <div class="relatorio-convite cartao">
+        <span class="icone icone-brilho" aria-hidden="true"></span>
+        <p><strong>Pronto para analisar</strong> Peça uma análise personalizada para a IA do SmartStock</p>
+      </div>
+    </section>
+
+    <!-- Depois do pedido. -->
+    <section id="relatorio-resposta">
+      <p class="relatorio-pergunta" id="relatorio-pergunta">Resuma a rotatividade do último mês e aponte os 3 itens mais parados</p>
+      <article class="relatorio cartao" id="relatorio-cartao">
+        <p class="relatorio-texto" id="relatorio-texto">No último mês, a rotatividade foi de <strong>14%</strong>. Os <strong>3 itens mais parados</strong> foram: <strong>Monitor Dell (45 un), Teclado Logitech (120 un) e Roteador TP-Link (2 un)</strong>. Houve baixa movimentação nessas categorias.</p>
+        <details id="relatorio-dados" open>
+          <summary id="relatorio-dados-titulo">Tabela de dados brutos</summary>
+          <table>
+            <thead>
+              <tr><th scope="col">Produto</th><th scope="col">SKU</th><th scope="col">Quantidade</th></tr>
+            </thead>
+            <tbody id="lista-relatorio-linhas">
+            <tr id="relatorio-linha-1">
+              <td id="relatorio-produto-1">Monitor Dell P2419H</td>
+              <td id="relatorio-sku-1">MON-D-24</td>
+              <td><strong><span id="relatorio-quantidade-1">45</span> un</strong></td>
+            </tr>
+            <tr id="relatorio-linha-2">
+              <td id="relatorio-produto-2">Teclado Logitech K120</td>
+              <td id="relatorio-sku-2">KEY-L-12</td>
+              <td><strong><span id="relatorio-quantidade-2">120</span> un</strong></td>
+            </tr>
+            <tr id="relatorio-linha-3">
+              <td id="relatorio-produto-3">Roteador TP-Link</td>
+              <td id="relatorio-sku-3">ROT-T-02</td>
+              <td><strong><span id="relatorio-quantidade-3">2</span> un</strong></td>
+            </tr>
+            </tbody>
+          </table>
+        </details>
+        <button class="relatorio-exportar" id="botao-exportar-dados" type="button"><span class="icone icone-exportar" aria-hidden="true"></span> Exportar Dados Completos</button>
+      </article>
+      <template id="modelo-relatorio-linha">
+            <tr id="relatorio-linha-n">
+              <td id="relatorio-produto-n"></td>
+              <td id="relatorio-sku-n"></td>
+              <td><strong><span id="relatorio-quantidade-n"></span> un</strong></td>
+            </tr>
+</template>
+    </section>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html" aria-current="page">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+</body>
+</html>

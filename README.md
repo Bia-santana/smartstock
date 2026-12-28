@@ -1,6 +1,8 @@
 <div align="center">
 
-# 📦 SmartStock
+<img src="view/imagens/logo.svg" alt="Logo do SmartStock" width="96">
+
+# SmartStock
 
 **Gestão de estoque por conversa com IA**
 
@@ -22,9 +24,9 @@ O SmartStock é um aplicativo de estoque para donos e gestores de pequenas e mé
 
 Este repositório tem a **camada de apresentação (View)** do sistema, feita só com HTML e CSS. Os botões, o chat e os relatórios ainda não funcionam de verdade: essa parte será do Controller e do Model. O **Python** (back-end) e o **Kotlin** (aplicativo) entram nas próximas etapas.
 
-> 🚧 As telas estão em produção e chegam em breve a este repositório.
-
 ## 📱 Telas
+
+![Telas do SmartStock](docs/telas.png)
 
 | Tela | Arquivo | O que mostra |
 | --- | --- | --- |
@@ -51,7 +53,7 @@ Não precisa instalar nada.
 ```text
 smartstock/
 ├── view/          Telas sem dados, prontas para receber o Controller
-│   ├── css/       Estilos gerais e um arquivo por tela
+│   ├── css/       Estilos gerais, ícones e um arquivo por tela
 │   ├── fontes/
 │   └── imagens/
 └── mock/          As mesmas telas, preenchidas com dados de exemplo
@@ -90,8 +92,21 @@ Os ids são o contrato entre a View e o Controller. O visual pode mudar, **os id
 
 **Do mock para os dados reais.** Basta o Controller preencher, nas telas de `view/`, os mesmos ids que o `mock/` já mostra preenchidos.
 
+**Telas sem dados.** Enquanto um id está vazio, o CSS mostra uma barra clara no lugar dele. Listas vazias mostram uma explicação (`produtos-vazio`, `movimentacoes-vazio`, `chat-vazio`), que some quando entra o primeiro item.
+
+**Classes que mudam com o dado.** Duas situações trocam a cor por classe, sem mexer nos ids:
+
+| Onde | Classes |
+| --- | --- |
+| Movimentação (`movimentacao-n`) | `tipo-entrada` ou `tipo-saida` |
+| Situação do produto (`produto-status-n`) | `status-cheio` ou `status-baixo` |
+
 ## 👩‍💻 Integrantes
 
 - Beatriz Mendonça
 - Heitor Vinicius
 - João Vitor
+
+## 📄 Créditos
+
+Fonte [Poppins](https://fonts.google.com/specimen/Poppins) (licença OFL) e ícones [Lucide](https://lucide.dev) (licença ISC).

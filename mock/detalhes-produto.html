@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detalhes do produto | SmartStock</title>
+  <link rel="icon" href="../view/imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../view/css/base.css">
+  <link rel="stylesheet" href="../view/css/icones.css">
+  <link rel="stylesheet" href="../view/css/componentes.css">
+  <link rel="stylesheet" href="../view/css/detalhes-produto.css">
+</head>
+<body>
+  <main class="tela tela-com-menu" id="tela-detalhes-produto">
+    <header>
+      <h1 id="produto-nome">Monitor Dell P2419H</h1>
+      <p class="detalhes-sku">SKU: <span id="produto-sku">MON-D-24</span></p>
+    </header>
+
+    <section>
+      <h2><label for="produto-descricao">Descrição</label> <button class="botao-icone" id="botao-editar-descricao" type="button" aria-label="Editar descrição"><span class="icone icone-editar" aria-hidden="true"></span></button></h2>
+      <textarea id="produto-descricao" rows="5" readonly>Monitor profissional de 23,8 polegadas (comumente chamado de 24&#34;) com painel IPS e resolução Full HD (1920 x 1080) a 60 Hz.</textarea>
+    </section>
+
+    <section class="cartao detalhes-quantidade">
+      <h2>Quantidade</h2>
+      <p><strong id="produto-quantidade">45</strong> unidades</p>
+      <div class="detalhes-acoes">
+        <a class="botao-verde" id="botao-adicionar-quantidade" aria-label="Adicionar quantidade" href="#modal-adicionar-quantidade"><span class="icone icone-mais" aria-hidden="true"></span> Adicionar</a>
+        <a class="botao-vermelho" id="botao-retirar-quantidade" aria-label="Retirar quantidade" href="#modal-retirar-quantidade"><span class="icone icone-menos" aria-hidden="true"></span> Retirar</a>
+      </div>
+    </section>
+
+    <section>
+      <h2><label for="produto-categoria">Categoria</label></h2>
+      <select id="produto-categoria">
+        <option selected>Eletrônicos</option>
+        <option>Escritório</option>
+        <option>Acessórios</option>
+      </select>
+    </section>
+
+    <section>
+      <h2>Últimas Movimentações</h2>
+      <ul class="lista-unida" id="lista-movimentacoes">
+        <li class="movimentacao tipo-entrada" id="movimentacao-1">
+          <span class="movimentacao-tipo"><span class="so-leitor" id="movimentacao-tipo-1">Entrada</span></span>
+          <strong class="movimentacao-produto" id="movimentacao-produto-1">Monitor Dell P2419H</strong>
+          <span class="movimentacao-quantidade"><span id="movimentacao-quantidade-1">3</span> un</span>
+          <span class="movimentacao-autor" id="movimentacao-autor-1">Via Chat (IA) - Heitor</span>
+          <time class="movimentacao-data" id="movimentacao-data-1">25/10/2026 - 14:30</time>
+        </li>
+        <li class="movimentacao tipo-saida" id="movimentacao-2">
+          <span class="movimentacao-tipo"><span class="so-leitor" id="movimentacao-tipo-2">Saída</span></span>
+          <strong class="movimentacao-produto" id="movimentacao-produto-2">Monitor Dell P2419H</strong>
+          <span class="movimentacao-quantidade"><span id="movimentacao-quantidade-2">1</span> un</span>
+          <span class="movimentacao-autor" id="movimentacao-autor-2">Manual - João</span>
+          <time class="movimentacao-data" id="movimentacao-data-2">25/10/2026 - 08:30</time>
+        </li>
+      </ul>
+      <div class="vazio" id="movimentacoes-vazio">
+        <span class="icone icone-movimentacoes" aria-hidden="true"></span>
+        <strong>Nenhuma movimentação</strong>
+        <p>As entradas e saídas aparecem aqui.</p>
+      </div>
+      <template id="modelo-movimentacao">
+        <li class="movimentacao tipo-entrada" id="movimentacao-n">
+          <span class="movimentacao-tipo"><span class="so-leitor" id="movimentacao-tipo-n"></span></span>
+          <strong class="movimentacao-produto" id="movimentacao-produto-n"></strong>
+          <span class="movimentacao-quantidade"><span id="movimentacao-quantidade-n"></span> un</span>
+          <span class="movimentacao-autor" id="movimentacao-autor-n"></span>
+          <time class="movimentacao-data" id="movimentacao-data-n"></time>
+        </li>
+</template>
+</section>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html" aria-current="page">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+
+  <section class="modal" id="modal-adicionar-quantidade" role="dialog" aria-labelledby="modal-adicionar-quantidade-titulo">
+    <form class="modal-caixa" id="form-adicionar-quantidade" action="detalhes-produto.html">
+      <header class="modal-topo">
+        <h2 id="modal-adicionar-quantidade-titulo">Adicionar Quantidade</h2>
+        <a class="modal-fechar" id="modal-adicionar-quantidade-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+      <div class="campo">
+        <label for="adicionar-quantidade-valor">Quantidade</label>
+        <div class="campo-caixa">
+          <input id="adicionar-quantidade-valor" type="number" placeholder="Informe quanto deseja adicionar" inputmode=&#34;numeric&#34;>
+        </div>
+      </div>
+      <button class="botao botao-pequeno" id="modal-adicionar-quantidade-confirmar" type="submit">Adicionar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-adicionar-quantidade-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+
+  <section class="modal" id="modal-retirar-quantidade" role="dialog" aria-labelledby="modal-retirar-quantidade-titulo">
+    <form class="modal-caixa" id="form-retirar-quantidade" action="detalhes-produto.html">
+      <header class="modal-topo">
+        <h2 id="modal-retirar-quantidade-titulo">Retirar Quantidade</h2>
+        <a class="modal-fechar" id="modal-retirar-quantidade-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+      <div class="campo">
+        <label for="retirar-quantidade-valor">Quantidade</label>
+        <div class="campo-caixa">
+          <input id="retirar-quantidade-valor" type="number" placeholder="Informe quanto deseja retirar" inputmode=&#34;numeric&#34;>
+        </div>
+      </div>
+      <button class="botao botao-pequeno" id="modal-retirar-quantidade-confirmar" type="submit">Retirar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-retirar-quantidade-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+</body>
+</html>

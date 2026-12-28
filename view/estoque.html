@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estoque | SmartStock</title>
+  <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/icones.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/estoque.css">
+</head>
+<body>
+  <main class="tela tela-com-menu" id="tela-estoque">
+    <header class="titulo-com-acao">
+      <h1>Estoque Atual</h1>
+      <a class="botao-acao" id="botao-novo-produto" href="#modal-adicionar-produto"><span class="icone icone-mais" aria-hidden="true"></span> Novo Produto</a>
+    </header>
+
+    <form class="busca" id="form-buscar-produto" action="estoque.html" role="search">
+      <input id="buscar-produto" type="search" placeholder="Buscar por nome ou SKU..." aria-label="Buscar por nome ou SKU">
+      <button class="botao-icone" id="botao-buscar-produto" type="submit" aria-label="Buscar"><span class="icone icone-lupa" aria-hidden="true"></span></button>
+    </form>
+
+    <fieldset class="chips chips-linha" id="filtros-categoria">
+      <legend class="so-leitor">Filtrar por categoria</legend>
+      <label class="chip" id="filtro-categoria-todos"><input type="radio" name="filtro-categoria" id="filtro-categoria-opcao-todos" checked> <span>Todos</span></label>
+      <template id="modelo-filtro-categoria">
+      <label class="chip" id="filtro-categoria-n"><input type="radio" name="filtro-categoria" id="filtro-categoria-opcao-n"> <span id="filtro-categoria-nome-n"></span></label>
+</template>
+    </fieldset>
+
+    <ul class="lista-unida" id="lista-produtos">
+    </ul>
+    <div class="vazio" id="produtos-vazio">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <strong>Nenhum produto por aqui</strong>
+      <p>Cadastre o primeiro em Novo Produto ou peça ao assistente.</p>
+    </div>
+    <template id="modelo-produto">
+      <li id="produto-n">
+        <a class="produto" id="produto-link-n" href="detalhes-produto.html">
+          <img class="produto-imagem" id="produto-imagem-n" src="imagens/produto.svg" alt="" width="62" height="57">
+          <strong class="produto-nome" id="produto-nome-n"></strong>
+          <span class="produto-sku">SKU: <span id="produto-sku-n"></span></span>
+          <strong class="produto-quantidade"><span id="produto-quantidade-n"></span> un</strong>
+          <span class="produto-status status-cheio" id="produto-status-n"></span>
+        </a>
+      </li>
+</template>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html" aria-current="page">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+
+  <section class="modal" id="modal-adicionar-produto" role="dialog" aria-labelledby="modal-adicionar-produto-titulo">
+    <form class="modal-caixa" id="form-adicionar-produto" action="estoque.html">
+      <header class="modal-topo">
+        <h2 id="modal-adicionar-produto-titulo">Adicionar Produto</h2>
+        <a class="modal-fechar" id="modal-adicionar-produto-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+      <div class="campo">
+        <label for="novo-produto-nome">Nome</label>
+        <div class="campo-caixa">
+          <input id="novo-produto-nome" type="text" placeholder="Digite o nome do produto">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="novo-produto-descricao">Descrição</label>
+        <div class="campo-caixa">
+          <input id="novo-produto-descricao" type="text" placeholder="Digite a descrição do produto">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="novo-produto-sku">SKU</label>
+        <div class="campo-caixa">
+          <input id="novo-produto-sku" type="text" placeholder="Digite o SKU do produto">
+        </div>
+      </div>
+<div class="campo">
+        <label for="novo-produto-categoria">Categoria</label>
+        <select id="novo-produto-categoria">
+          <option value="">Selecione a categoria</option>
+        </select>
+      </div>
+      <button class="botao botao-pequeno" id="modal-adicionar-produto-confirmar" type="submit">Adicionar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-adicionar-produto-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+</body>
+</html>

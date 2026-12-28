@@ -1,0 +1,6 @@
+@import "entrada.css";
+
+.tela-cadastro .entrada-topo { padding: 28px var(--margem) 68px; }
+.tela-cadastro .entrada-topo h1 { margin-top: 16px; }
+#form-cadastro { margin-top: -68px; }
+#form-cadastro .caixa-marcar { color: var(--texto-suave); font-size: 13px; }

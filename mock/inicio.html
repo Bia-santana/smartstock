@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início | SmartStock</title>
+  <link rel="icon" href="../view/imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../view/css/base.css">
+  <link rel="stylesheet" href="../view/css/icones.css">
+  <link rel="stylesheet" href="../view/css/componentes.css">
+  <link rel="stylesheet" href="../view/css/inicio.css">
+</head>
+<body>
+  <main class="tela tela-com-menu" id="tela-inicio">
+    <header class="inicio-topo">
+      <p class="marca marca-clara"><img src="../view/imagens/logo.svg" alt="" width="28" height="28"> SmartStock</p>
+      <img class="inicio-foto" id="usuario-foto" src="imagens/perfil.png" alt="Foto do perfil" width="73" height="78">
+      <h1>Olá, <span id="usuario-nome">Heitor</span>!</h1>
+      <p id="loja-nome">Loja Central</p>
+    </header>
+
+    <section class="resumo cartao" id="resumo-estoque" aria-label="Resumo do estoque">
+      <div class="resumo-item resumo-principal">
+        <h2>Total de Itens</h2>
+        <strong id="resumo-total-itens">230.000</strong>
+      </div>
+      <div class="resumo-item resumo-baixa">
+        <h2>Itens em Baixa</h2>
+        <strong id="resumo-itens-baixa">8</strong>
+      </div>
+      <div class="resumo-item">
+        <h2>Movimentações Hoje</h2>
+        <strong id="resumo-movimentacoes-hoje">50</strong>
+      </div>
+    </section>
+
+    <section class="alertas" id="alertas-ia" aria-label="Alertas da IA">
+      <ul class="lista" id="lista-alertas">
+        <li class="alerta" id="alerta-1">
+          <span class="icone icone-alerta" aria-hidden="true"></span>
+          <strong>Alerta IA</strong>
+          <a id="alerta-link-1" href="chat.html"><span id="alerta-texto-1">O estoque de Cabos de Rede está quase zerado. Deseja repor?</span></a>
+        </li>
+      </ul>
+      <template id="modelo-alerta">
+        <li class="alerta" id="alerta-n">
+          <span class="icone icone-alerta" aria-hidden="true"></span>
+          <strong>Alerta IA</strong>
+          <a id="alerta-link-n" href="chat.html"><span id="alerta-texto-n"></span></a>
+        </li>
+</template>
+    </section>
+
+    <a class="atalho-ia" id="atalho-assistente" href="chat.html">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+      <strong>Fale com o assistente</strong>
+      <span>Ex: Dê baixa em 5 mouses</span>
+    </a>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html" aria-current="page">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+</body>
+</html>

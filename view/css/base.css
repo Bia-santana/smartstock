@@ -1,0 +1,92 @@
+/* Fontes, cores e regras gerais. Vale para todas as telas. */
+
+@font-face { font-family: Poppins; font-weight: 300; font-display: swap; src: url("../fontes/poppins-light.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 400; font-display: swap; src: url("../fontes/poppins-regular.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 500; font-display: swap; src: url("../fontes/poppins-medium.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 600; font-display: swap; src: url("../fontes/poppins-semibold.woff2") format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 700; font-display: swap; src: url("../fontes/poppins-bold.woff2") format("woff2"); }
+
+:root {
+  /* Marca. O degradê é só da IA: logo, botão do assistente e envio de mensagem. */
+  --primaria: #0e1b30;
+  --primaria-clara: #1c3155;
+  --secundaria: #1d64d8;
+  --ia: linear-gradient(135deg, #7a2be0, #1668d6);
+
+  /* Situações: cor forte para texto e ícone, cor clara para o fundo */
+  --sucesso: #0f7a4a;
+  --sucesso-fundo: #e3f6ec;
+  --alerta: #bf2f2f;
+  --alerta-fundo: #fdebeb;
+  --info-fundo: #e6effd;
+
+  /* Superfícies e texto */
+  --fundo: #f5f7fb;
+  --branco: #fff;
+  --texto: #1b2436;
+  --texto-suave: #5b6579;
+  --linha: #e1e6ef;
+
+  --sombra: 0 1px 2px rgb(14 27 48 / 0.05), 0 6px 16px rgb(14 27 48 / 0.06);
+  --sombra-alta: 0 4px 8px rgb(14 27 48 / 0.06), 0 16px 32px rgb(14 27 48 / 0.12);
+  --raio: 16px;
+  --raio-campo: 12px;
+  --margem: 24px;
+  --menu-altura: 68px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #dfe5ef;
+  color: var(--texto);
+  font: 400 15px/1.5 Poppins, system-ui, sans-serif;
+}
+
+h1, h2, p, ul, ol, fieldset { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button, a, label, select { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+
+h1 { color: var(--primaria); font-size: 24px; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; }
+h1, h2 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+::selection { background: #cfe0fb; color: var(--primaria); }
+input, textarea { caret-color: var(--secundaria); }
+
+:focus-visible { outline: 3px solid var(--secundaria); outline-offset: 2px; }
+
+/* Cada tela ocupa a largura do celular e fica centralizada no computador. */
+.tela {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 32px var(--margem);
+  background: var(--fundo);
+}
+.tela-com-menu { padding-bottom: calc(var(--menu-altura) + 56px); }
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a, button, .chip, .aba, .campo-caixa, .busca { transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s, color 0.15s, transform 0.1s; }
+  .modal:target .modal-caixa { animation: subir 0.2s ease-out; }
+  @keyframes subir { from { opacity: 0; transform: translateY(16px); } }
+}

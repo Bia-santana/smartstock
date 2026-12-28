@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajustes | SmartStock</title>
+  <link rel="icon" href="imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/icones.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/ajustes.css">
+</head>
+<body>
+  <main class="tela tela-com-menu" id="tela-ajustes">
+    <h1>Ajustes</h1>
+
+    <section class="usuario cartao" id="cartao-usuario" aria-label="Seus dados">
+      <img id="usuario-foto" src="imagens/avatar.svg" alt="Foto do perfil" width="55" height="55">
+      <strong id="usuario-nome"></strong>
+      <span class="usuario-perfil" id="usuario-perfil"></span>
+      <span id="usuario-email"></span>
+    </section>
+
+    <section id="secao-minha-conta">
+      <h2>Minha Conta</h2>
+      <div class="opcoes">
+        <a class="opcao" id="opcao-editar-dados" href="#"><span class="icone icone-pessoa" aria-hidden="true"></span> Editar dados pessoais</a>
+        <a class="opcao" id="opcao-alterar-senha" href="#"><span class="icone icone-cadeado" aria-hidden="true"></span> Alterar senha</a>
+      </div>
+    </section>
+
+    <section id="secao-equipe">
+      <h2>Gestão de Equipe (Admin)</h2>
+      <ul class="opcoes" id="lista-funcionarios">
+      </ul>
+      <template id="modelo-funcionario">
+        <li id="funcionario-n">
+          <a class="funcionario" id="funcionario-link-n" href="#">
+            <img id="funcionario-foto-n" src="imagens/avatar.svg" alt="" width="32" height="32">
+            <strong id="funcionario-nome-n"></strong>
+            <span id="funcionario-perfil-n"></span>
+          </a>
+        </li>
+</template>
+      <a class="link link-adicionar" id="botao-adicionar-funcionario" href="#modal-adicionar-funcionario"><span class="icone icone-mais" aria-hidden="true"></span> Adicionar Funcionário</a>
+    </section>
+
+    <section id="secao-administracao">
+      <h2>Administração</h2>
+      <div class="opcoes">
+        <a class="opcao" id="opcao-historico-conversas" href="#"><span class="icone icone-conversas" aria-hidden="true"></span> Histórico de conversas (Auditoria)</a>
+        <a class="opcao" id="opcao-historico-movimentacoes" href="historico.html"><span class="icone icone-historico" aria-hidden="true"></span> Histórico de movimentações</a>
+      </div>
+    </section>
+
+    <a class="sair" id="botao-sair" href="login.html"><span class="icone icone-sair" aria-hidden="true"></span> Sair da Conta</a>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html" aria-current="page">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+
+  <section class="modal" id="modal-adicionar-funcionario" role="dialog" aria-labelledby="modal-adicionar-funcionario-titulo">
+    <form class="modal-caixa" id="form-adicionar-funcionario" action="ajustes.html">
+      <header class="modal-topo">
+        <h2 id="modal-adicionar-funcionario-titulo">Adicionar Funcionário</h2>
+        <a class="modal-fechar" id="modal-adicionar-funcionario-fechar" href="#" aria-label="Fechar"><span class="icone icone-fechar" aria-hidden="true"></span></a>
+      </header>
+      <div class="campo">
+        <label for="novo-funcionario-nome">Nome completo</label>
+        <div class="campo-caixa">
+          <input id="novo-funcionario-nome" type="text" placeholder="Digite o nome do funcionário">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="novo-funcionario-email">E-mail</label>
+        <div class="campo-caixa">
+          <input id="novo-funcionario-email" type="email" placeholder="Digite o e-mail">
+        </div>
+      </div>
+      <button class="botao botao-pequeno" id="modal-adicionar-funcionario-confirmar" type="submit">Adicionar</button>
+      <a class="botao botao-pequeno botao-contorno" id="modal-adicionar-funcionario-cancelar" href="#">Cancelar</a>
+    </form>
+  </section>
+</body>
+</html>

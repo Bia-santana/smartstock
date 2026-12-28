@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Criar conta | SmartStock</title>
+  <link rel="icon" href="../view/imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../view/css/base.css">
+  <link rel="stylesheet" href="../view/css/icones.css">
+  <link rel="stylesheet" href="../view/css/componentes.css">
+  <link rel="stylesheet" href="../view/css/cadastro.css">
+</head>
+<body>
+  <main class="tela tela-entrada tela-cadastro" id="tela-cadastro">
+    <header class="entrada-topo">
+      <p class="marca marca-clara"><img src="../view/imagens/logo.svg" alt="" width="32" height="32"> SmartStock</p>
+      <h1>Crie sua Conta</h1>
+      <p>Preencha seus dados e os da sua loja.</p>
+    </header>
+
+    <form class="cartao" id="form-cadastro" action="inicio.html">
+      <div class="campo">
+        <label for="cadastro-nome">Nome completo</label>
+        <div class="campo-caixa">
+          <span class="icone icone-pessoa" aria-hidden="true"></span>
+          <input id="cadastro-nome" type="text" placeholder="Digite seu nome" autocomplete=&#34;name&#34; value="Heitor Souza">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="cadastro-email">E-mail</label>
+        <div class="campo-caixa">
+          <span class="icone icone-email" aria-hidden="true"></span>
+          <input id="cadastro-email" type="email" placeholder="Digite seu e-mail" autocomplete=&#34;email&#34; value="heitor@loja.com">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="cadastro-senha">Senha</label>
+        <div class="campo-caixa">
+          <span class="icone icone-cadeado" aria-hidden="true"></span>
+          <input id="cadastro-senha" type="password" placeholder="Digite sua senha" autocomplete=&#34;new-password&#34;>
+          <button class="botao-icone" id="cadastro-senha-mostrar" type="button" aria-label="Mostrar senha"><span class="icone icone-olho" aria-hidden="true"></span></button>
+        </div>
+      </div>
+      <div class="campo">
+        <label for="cadastro-loja-nome">Nome da loja</label>
+        <div class="campo-caixa">
+          <span class="icone icone-loja" aria-hidden="true"></span>
+          <input id="cadastro-loja-nome" type="text" placeholder="Digite o nome da loja" autocomplete=&#34;organization&#34; value="Loja Central">
+        </div>
+      </div>
+      <div class="campo">
+        <label for="cadastro-loja-cnpj">CNPJ</label>
+        <div class="campo-caixa">
+          <span class="icone icone-documento" aria-hidden="true"></span>
+          <input id="cadastro-loja-cnpj" type="text" placeholder="Digite o CNPJ da loja" inputmode=&#34;numeric&#34; value="00.000.000/0000-00">
+        </div>
+      </div>
+<label class="caixa-marcar"><input id="cadastro-termos" type="checkbox"> Aceito os Termos de Uso</label>
+      <p class="mensagem-erro" id="cadastro-erro" role="alert"></p>
+      <button class="botao" id="botao-cadastrar" type="submit">Cadastrar</button>
+    </form>
+
+    <p class="entrada-rodape">Já tem uma conta? <a class="link" id="link-entrar" href="login.html">Entrar</a></p>
+  </main>
+</body>
+</html>

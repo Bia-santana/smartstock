@@ -1,0 +1,13 @@
+#tela-historico { display: grid; align-content: start; gap: 20px; }
+.abas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; border-radius: 14px; background: #e2e8f2; }
+.aba { position: relative; display: grid; place-items: center; min-height: 40px; border-radius: 11px; color: var(--texto-suave); font-weight: 500; }
+.aba:has(:checked) { background: var(--branco); box-shadow: 0 1px 4px rgb(14 27 48 / 0.14); color: var(--primaria); font-weight: 600; }
+.periodo { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 6px; padding: 14px 16px 16px; color: var(--texto-suave); }
+.periodo legend { float: left; grid-column: 1 / -1; padding: 0; color: var(--primaria); font-weight: 600; }
+.periodo-data { position: relative; display: flex; align-items: center; gap: 6px; min-height: 44px; min-width: 0; padding: 0 8px; border: 1px solid var(--linha); border-radius: var(--raio-campo); background: var(--branco); }
+.periodo-data .icone { --tamanho: 18px; }
+.periodo-data:focus-within { border-color: var(--secundaria); box-shadow: 0 0 0 3px rgb(29 100 216 / 0.18); }
+.periodo-data input { flex: 1; min-width: 0; padding: 0; border: 0; outline: 0; background: none; color: var(--texto); font-size: 13px; font-weight: 500; }
+.periodo-data input::-webkit-calendar-picker-indicator { position: absolute; inset: 0; width: auto; height: auto; opacity: 0; cursor: pointer; }
+.historico-total { margin-bottom: -8px; color: var(--primaria); font-size: 16px; font-weight: 600; }
+@media (max-width: 379px) { .periodo-data .icone { display: none; } }

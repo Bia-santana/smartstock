@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Histórico | SmartStock</title>
+  <link rel="icon" href="../view/imagens/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../view/css/base.css">
+  <link rel="stylesheet" href="../view/css/icones.css">
+  <link rel="stylesheet" href="../view/css/componentes.css">
+  <link rel="stylesheet" href="../view/css/historico.css">
+</head>
+<body>
+  <main class="tela tela-com-menu" id="tela-historico">
+    <h1>Histórico de Movimentações</h1>
+
+    <fieldset class="abas" id="filtros-tipo">
+      <legend class="so-leitor">Tipo de movimentação</legend>
+      <label class="aba"><input type="radio" name="filtro-tipo" id="filtro-tipo-entradas"> <span>Entradas</span></label>
+      <label class="aba"><input type="radio" name="filtro-tipo" id="filtro-tipo-saidas"> <span>Saídas</span></label>
+      <label class="aba"><input type="radio" name="filtro-tipo" id="filtro-tipo-todas" checked> <span>Todas</span></label>
+    </fieldset>
+
+    <fieldset class="periodo cartao" id="filtro-periodo">
+      <legend>Período</legend>
+      <span class="periodo-data"><span class="icone icone-calendario" aria-hidden="true"></span><input id="filtro-data-inicio" type="date" aria-label="Data de início" value="2026-10-25"></span>
+      <span aria-hidden="true">–</span>
+      <span class="periodo-data"><span class="icone icone-calendario" aria-hidden="true"></span><input id="filtro-data-fim" type="date" aria-label="Data de fim" value="2026-10-25"></span>
+    </fieldset>
+
+    <p class="historico-total"><span id="historico-total">2</span> Movimentações</p>
+
+    <section aria-label="Movimentações">
+      <ul class="lista-unida" id="lista-movimentacoes">
+        <li class="movimentacao tipo-entrada" id="movimentacao-1">
+          <span class="movimentacao-tipo"><span class="so-leitor" id="movimentacao-tipo-1">Entrada</span></span>
+          <strong class="movimentacao-produto" id="movimentacao-produto-1">Monitor Dell P2419H</strong>
+          <span class="movimentacao-quantidade"><span id="movimentacao-quantidade-1">3</span> un</span>
+          <span class="movimentacao-autor" id="movimentacao-autor-1">Via Chat (IA) - Heitor</span>
+          <time class="movimentacao-data" id="movimentacao-data-1">25/10/2026 - 14:30</time>
+        </li>
+        <li class="movimentacao tipo-saida" id="movimentacao-2">
+          <span class="movimentacao-tipo"><span class="so-leitor" id="movimentacao-tipo-2">Saída</span></span>
+          <strong class="movimentacao-produto" id="movimentacao-produto-2">Monitor Dell P2419H</strong>
+          <span class="movimentacao-quantidade"><span id="movimentacao-quantidade-2">1</span> un</span>
+          <span class="movimentacao-autor" id="movimentacao-autor-2">Manual - João</span>
+          <time class="movimentacao-data" id="movimentacao-data-2">25/10/2026 - 08:30</time>
+        </li>
+      </ul>
+      <div class="vazio" id="movimentacoes-vazio">
+        <span class="icone icone-movimentacoes" aria-hidden="true"></span>
+        <strong>Nenhuma movimentação</strong>
+        <p>As entradas e saídas aparecem aqui.</p>
+      </div>
+      <template id="modelo-movimentacao">
+        <li class="movimentacao tipo-entrada" id="movimentacao-n">
+          <span class="movimentacao-tipo"><span class="so-leitor" id="movimentacao-tipo-n"></span></span>
+          <strong class="movimentacao-produto" id="movimentacao-produto-n"></strong>
+          <span class="movimentacao-quantidade"><span id="movimentacao-quantidade-n"></span> un</span>
+          <span class="movimentacao-autor" id="movimentacao-autor-n"></span>
+          <time class="movimentacao-data" id="movimentacao-data-n"></time>
+        </li>
+</template>
+</section>
+  </main>
+
+  <nav class="menu" id="menu-principal" aria-label="Menu principal">
+    <a class="menu-item" id="menu-inicio" href="inicio.html">
+      <span class="icone icone-casa" aria-hidden="true"></span>
+      <span>Início</span>
+    </a>
+    <a class="menu-item" id="menu-estoque" href="estoque.html">
+      <span class="icone icone-caixa" aria-hidden="true"></span>
+      <span>Estoque</span>
+    </a>
+    <a class="menu-ia" id="menu-chat" href="chat.html" aria-label="Abrir o assistente">
+      <span class="icone icone-brilho" aria-hidden="true"></span>
+    </a>
+    <a class="menu-item" id="menu-relatorios" href="relatorios.html">
+      <span class="icone icone-grafico" aria-hidden="true"></span>
+      <span>Relatórios</span>
+    </a>
+    <a class="menu-item" id="menu-ajustes" href="ajustes.html" aria-current="page">
+      <span class="icone icone-engrenagem" aria-hidden="true"></span>
+      <span>Ajustes</span>
+    </a>
+  </nav>
+</body>
+</html>
