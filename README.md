@@ -53,7 +53,7 @@ Não precisa instalar nada.
 ```text
 smartstock/
 ├── view/          Telas sem dados, prontas para receber o Controller
-│   ├── css/       Estilos gerais, ícones e um arquivo por tela
+│   ├── css/       Estilos gerais, ícones, animações e um arquivo por tela
 │   ├── fontes/
 │   └── imagens/
 └── mock/          As mesmas telas, preenchidas com dados de exemplo

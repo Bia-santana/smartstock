@@ -1,0 +1,101 @@
+/* Animações, só com CSS. Quem pede menos movimento no aparelho não vê nenhuma delas. */
+
+@media (prefers-reduced-motion: no-preference) {
+  :root { --suave: cubic-bezier(0.16, 1, 0.3, 1); interpolate-size: allow-keywords; }
+
+  @keyframes subir { from { opacity: 0; transform: translateY(20px); } }
+  @keyframes aparecer { from { opacity: 0; } }
+  @keyframes saltar { from { opacity: 0; transform: scale(0.5); } 60% { transform: scale(1.08); } }
+  @keyframes vir-da-direita { from { opacity: 0; transform: translateX(28px); } }
+  @keyframes vir-da-esquerda { from { opacity: 0; transform: translateX(-28px); } }
+
+  /* Resposta ao toque */
+  a, button, .chip, .aba, .campo-caixa, .busca { transition: background-color 0.18s, border-color 0.18s, box-shadow 0.18s, color 0.18s, filter 0.18s, transform 0.18s var(--suave); }
+  .chip:active, .atalho-ia:active, .chat-nova:active, .link-adicionar:active, .sair:active { transform: scale(0.96); }
+  .menu-item:active .icone { transform: scale(0.8); }
+  .menu-item .icone, .opcao::after, .funcionario::after { transition: transform 0.18s var(--suave); }
+  .opcao:hover::after, .funcionario:hover::after { transform: translate(3px, -50%) rotate(45deg); }
+
+  /* Menu: o ícone da tela atual salta e o traço cresce. O brilho da IA pisca de leve. */
+  .menu-item[aria-current] .icone { animation: saltar 0.4s var(--suave) backwards; }
+  .menu-item[aria-current]::after { animation: crescer 0.35s 0.1s var(--suave) backwards; }
+  @keyframes crescer { from { transform: scaleX(0); } }
+  .menu-ia .icone { animation: brilhar 3.2s ease-in-out infinite; }
+  @keyframes brilhar { 0%, 60%, 100% { transform: none; } 75% { transform: scale(1.18) rotate(12deg); } }
+
+  /* Conteúdo entra em sequência, de cima para baixo */
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes) > *,
+  #tela-estoque > *, .resumo, .alertas, .atalho-ia { animation: subir 0.45s var(--suave) backwards; }
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, #tela-estoque) > :nth-child(2) { animation-delay: 0.05s; }
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, #tela-estoque) > :nth-child(3) { animation-delay: 0.1s; }
+  :is(#tela-detalhes-produto, #tela-relatorios, #tela-historico, #tela-ajustes, #tela-estoque) > :nth-child(n + 4) { animation-delay: 0.15s; }
+  .alertas { animation-delay: 0.1s; }
+  .atalho-ia { animation-delay: 0.18s; }
+
+  .lista-unida > li { animation: subir 0.45s 0.15s var(--suave) backwards; }
+  .lista-unida > li:nth-child(2) { animation-delay: 0.22s; }
+  .lista-unida > li:nth-child(3) { animation-delay: 0.29s; }
+  .lista-unida > li:nth-child(4) { animation-delay: 0.36s; }
+
+  /* Entrada: a seta chega de cima. Saída: a seta vai embora. */
+  .movimentacao-tipo { overflow: hidden; }
+  .tipo-entrada .movimentacao-tipo::before { animation: seta-entrar 0.5s 0.4s var(--suave) backwards; }
+  .tipo-saida .movimentacao-tipo::before { animation: seta-sair 0.5s 0.45s var(--suave) backwards; }
+  @keyframes seta-entrar { from { transform: translate(22px, -22px); } }
+  @keyframes seta-sair { from { transform: translate(-22px, 22px); } }
+
+  /* Estoque baixo e alerta chamam a atenção uma vez */
+  .status-baixo { animation: chamar 0.6s 0.8s ease-in-out 2; }
+  .alerta .icone { animation: balancar 0.6s 0.7s ease-in-out; }
+  @keyframes chamar { 50% { transform: scale(1.1); } }
+  @keyframes balancar { 20%, 60% { transform: rotate(-12deg); } 40%, 80% { transform: rotate(12deg); } }
+
+  /* Login e cadastro */
+  .entrada-topo img { animation: saltar 0.6s var(--suave) backwards; }
+  .entrada-topo :is(h1, p:not(.marca)) { animation: aparecer 0.5s 0.2s backwards; }
+  .tela-entrada .cartao { animation: subir 0.55s 0.12s var(--suave) backwards; }
+  .entrada-rodape { animation: aparecer 0.5s 0.4s backwards; }
+  .campo-caixa:has(:user-invalid) { animation: tremer 0.35s; }
+  @keyframes tremer { 25%, 75% { transform: translateX(-5px); } 50% { transform: translateX(5px); } }
+
+  /* Conversa: a pergunta, os três pontos, a resposta e o recibo */
+  .mensagem-usuario { animation: vir-da-direita 0.4s var(--suave) backwards; }
+  .mensagem-ia { animation: vir-da-esquerda 0.4s var(--suave) backwards; }
+  .recibo { animation: subir 0.5s var(--suave) backwards; }
+  .recibo h2 .icone { animation: saltar 0.5s 0.2s var(--suave) backwards; }
+  #mensagem-usuario-1 { animation-delay: 0.2s; }
+  #mensagem-ia-1 { animation-delay: 0.7s; }
+  #recibo-1 { animation-delay: 2.5s; }
+  #recibo-1 h2 .icone { animation-delay: 2.8s; }
+  #mensagem-ia-1 p { position: relative; animation: esconder-texto 1.9s step-end backwards; }
+  #mensagem-ia-1 p::before {
+    content: "";
+    position: absolute;
+    top: calc(50% - 4px);
+    left: 16px;
+    width: 48px;
+    height: 8px;
+    background: radial-gradient(circle closest-side, var(--texto-suave) 92%, transparent) 0 0 / 16px 8px repeat-x;
+    clip-path: inset(0 0 0 0);
+    opacity: 0;
+    animation: digitando 0.6s 0.7s ease-in-out 2 alternate;
+  }
+  @keyframes esconder-texto { from { color: transparent; } }
+  @keyframes digitando { from { opacity: 0.25; } to { opacity: 1; } }
+
+  /* Relatório: pergunta, resposta e a tabela que abre e fecha */
+  .relatorio-pergunta { animation: vir-da-direita 0.45s 0.15s var(--suave) backwards; }
+  .relatorio { animation: subir 0.5s 0.4s var(--suave) backwards; }
+  .relatorio details::details-content { height: 0; overflow: hidden; transition: height 0.3s var(--suave), content-visibility 0.3s allow-discrete; }
+  .relatorio details[open]::details-content { height: auto; }
+  .relatorio summary::after { transition: transform 0.25s var(--suave); }
+  .abas::before { transition: transform 0.3s var(--suave); }
+
+  /* Janelas */
+  .modal:target { animation: aparecer 0.2s; }
+  .modal:target .modal-caixa { animation: subir 0.35s var(--suave); }
+
+  /* Barra que guarda o lugar do dado enquanto ele não chega */
+  :is(#usuario-nome, #usuario-email, #loja-nome, #produto-nome, #produto-sku, #produto-quantidade, .resumo-item strong):empty::before { animation: esperar 1.2s ease-in-out infinite alternate; }
+  @keyframes esperar { to { opacity: 0.06; } }
+}

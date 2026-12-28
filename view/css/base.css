@@ -84,9 +84,3 @@ input, textarea { caret-color: var(--secundaria); }
   clip-path: inset(50%);
   white-space: nowrap;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  a, button, .chip, .aba, .campo-caixa, .busca { transition: background-color 0.15s, border-color 0.15s, box-shadow 0.15s, color 0.15s, transform 0.1s; }
-  .modal:target .modal-caixa { animation: subir 0.2s ease-out; }
-  @keyframes subir { from { opacity: 0; transform: translateY(16px); } }
-}

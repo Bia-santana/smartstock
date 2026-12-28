@@ -1,7 +1,12 @@
 #tela-historico { display: grid; align-content: start; gap: 20px; }
-.abas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; border-radius: 14px; background: #e2e8f2; }
+.abas { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; padding: 4px; border-radius: 14px; background: #e2e8f2; }
 .aba { position: relative; display: grid; place-items: center; min-height: 40px; border-radius: 11px; color: var(--texto-suave); font-weight: 500; }
-.aba:has(:checked) { background: var(--branco); box-shadow: 0 1px 4px rgb(14 27 48 / 0.14); color: var(--primaria); font-weight: 600; }
+.aba:has(:checked) { color: var(--primaria); font-weight: 600; }
+
+/* O fundo branco fica sob a opção marcada e desliza até a próxima. */
+.abas::before { content: ""; position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 16px) / 3); border-radius: 11px; background: var(--branco); box-shadow: 0 1px 4px rgb(14 27 48 / 0.14); }
+.abas:has(#filtro-tipo-saidas:checked)::before { transform: translateX(calc(100% + 4px)); }
+.abas:has(#filtro-tipo-todas:checked)::before { transform: translateX(calc(200% + 8px)); }
 .periodo { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 6px; padding: 14px 16px 16px; color: var(--texto-suave); }
 .periodo legend { float: left; grid-column: 1 / -1; padding: 0; color: var(--primaria); font-weight: 600; }
 .periodo-data { position: relative; display: flex; align-items: center; gap: 6px; min-height: 44px; min-width: 0; padding: 0 8px; border: 1px solid var(--linha); border-radius: var(--raio-campo); background: var(--branco); }
